@@ -1,18 +1,68 @@
-<h1 align="center">Hi 👋, I'm Meriem</h1>
-<h3 align="center">A passionate frontend and backend developer from Tunisia</h3>
+<div align="center">
 
-- 🌱 I’m currently learning **Angular, Spring Boot, and Symfony**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:064E3B,100:6D28D9&height=200&section=header&text=Meriem%20Zroud&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Cyber%20Security%20%7C%20Cloud%20%7C%20AI&descSize=18&descAlignY=58" width="100%" alt="Meriem Zroud, Cyber Security | Cloud | AI"/>
 
-- 💬 Ask me about **Angular, PHP, Symfony and Spring Boot**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=%24+whoami+%E2%86%92+Meriem+%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB;%F0%9F%94%90+Cyber+Security+%7C+Protect+and+defend;%E2%98%81%EF%B8%8F+Cloud+%7C+Build+and+secure;%F0%9F%A4%96+AI+%7C+Learn+and+innovate" alt="Typing animation"/>
 
-- 📫 How to reach me **meriemzroud7@gmail.com**
+[![Email](https://img.shields.io/badge/Email-meriemzroud7%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:meriemzroud7@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-meriemzroud7-181717?style=for-the-badge&logo=github)](https://github.com/meriemzroud7)
+![Profile views](https://komarev.com/ghpvc/?username=meriemzroud7&style=for-the-badge&color=00FF9C)
 
-- ⚡ Fun fact **I love discovering new technologies, and I think I'm pretty funny! 😄**
+</div>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+## 🖥️ whoami
+
+```bash
+meriem@secure-cloud:~$ cat profile.yml
+name: Meriem Zroud
+location: Tunisia
+studies: Engineering cycle in Cloud & Cyber Security
+interests: [Cyber Security, Cloud, Artificial Intelligence]
+background: Frontend and backend development
+learning: [Angular, Spring Boot, Symfony]
+fun_fact: I think I'm pretty funny 😄
+```
+
+## 🔐 Cyber Security
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=kali,linux,bash" alt="Kali, Linux, Bash"/>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
+  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP"/>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://symfony.com" target="_blank" rel="noreferrer"> <img src="https://symfony.com/logos/symfony_black_03.svg" alt="symfony" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+## ☁️ Cloud & DevOps
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,terraform,git" alt="AWS, Azure, Docker, Kubernetes, Terraform, Git"/>
+</p>
+
+## 🤖 Artificial Intelligence
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn" alt="Python, TensorFlow, PyTorch, scikit-learn"/>
+</p>
+
+## 🛠️ Development
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,bootstrap,tailwind,php,symfony,spring&perline=10" alt="Angular, TypeScript, JavaScript, HTML, CSS, Bootstrap, Tailwind, PHP, Symfony, Spring"/>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=cpp,mysql,firebase,flutter,dart,androidstudio,figma&perline=10" alt="C++, MySQL, Firebase, Flutter, Dart, Android Studio, Figma"/>
+</p>
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=meriemzroud7&theme=radical" width="95%" alt="Profile details"/>
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=meriemzroud7&theme=radical" alt="GitHub stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=meriemzroud7&theme=radical" alt="Languages"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=meriemzroud7&theme=radical&hide_border=true" alt="GitHub streak"/>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:064E3B,100:020617&height=110&section=footer" width="100%" alt=""/>
